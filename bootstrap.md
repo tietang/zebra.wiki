@@ -32,3 +32,47 @@ Usage of ./zebra_darwin_amd64-0.1-pre:
         多个地址用逗号分隔 (default "127.0.0.1:2181")
 
 ```
+
+## 运行
+
+### 通过默认配置文件启动
+
+```
+$ ./zebra
+```
+
+### 指定配置文件启动
+
+```
+$ ./zebra -file /home/tietang/proxy.ini
+或者
+$ ./zebra -bootstrap file -file /home/tietang/proxy.ini
+
+```
+
+### 从Zookeeper启动
+
+默认root为`/zebra/bootstrap`。
+
+```
+
+$ ./zebra -bootstrap zk -zkUrls 192.168.1.10:2181,192.168.1.11:2181
+或者
+
+$ ./zebra -bootstrap zk -zkUrls 192.168.1.10:2181,192.168.1.11:2181 -zkRoot /path/to/zebra/bootstrap
+
+```
+
+
+### 从Consul启动
+
+默认root为`zebra/bootstrap`。
+
+```
+
+$ ./zebra -bootstrap consul -address 192.168.1.10:8500
+或者
+
+$ ./zebra -bootstrap consul -address 192.168.1.10:8500 -root path/to/zebra/bootstrap
+
+```
