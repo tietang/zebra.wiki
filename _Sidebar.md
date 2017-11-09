@@ -1,12 +1,14 @@
- Pages 11
-Home
-bootstrap
-config
-discovery
-download
-ext
-features
-k8s
-lb
-proxy zk
-routes_config
+##Pages
+- [Home](https://github.com/tietang/zebra/wiki/Home)
+- [features](https://github.com/tietang/zebra/wiki/features)
+- [download](https://github.com/tietang/zebra/wiki/download/download)
+- bootstrap
+	- [bootstrap](https://github.com/tietang/zebra/wiki/bootstrap/bootstrap)
+- config
+	- [config](https://github.com/tietang/zebra/wiki/config/config)
+	- [discovery](https://github.com/tietang/zebra/wiki/config/discovery)
+	- [k8s](https://github.com/tietang/zebra/wiki/config/k8s)
+	- [load balance](https://github.com/tietang/zebra/wiki/config/lb)
+	- [routes config](https://github.com/tietang/zebra/wiki/config/routes_config) 
+	- [by zookeeper](https://github.com/tietang/zebra/wiki/bootstrap/proxy-zk) 
+- [ext](https://github.com/tietang/zebra/wiki/ext) 
