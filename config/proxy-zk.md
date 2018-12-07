@@ -60,7 +60,7 @@ proxy.DefaultRun()
 
 ```
 
-/configs/apps/eureka/server=urls=http://dev.discovery.shishike.com/eureka
+/configs/apps/eureka/server=urls=http://eureka:8761/eureka
 /configs/apps/hystrix/default=ErrorPercentThreshold=50
 /configs/apps/hystrix/default=MaxConcurrentRequests=100
 /configs/apps/hystrix/default=RequestVolumeThreshold=20
