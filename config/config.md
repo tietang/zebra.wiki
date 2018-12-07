@@ -89,7 +89,7 @@ server.enabled = true
 ## 多个集群用逗号分隔
 ;server.cluster = cluster1,cluster2
 #server.urls=http://eureka.didispace.com/eureka
-server.urls = http://dev.discovery.shishike.com/eureka
+server.urls = http://eureka:8761/eureka
 discovery.interval = 10s
 
 [consul]
